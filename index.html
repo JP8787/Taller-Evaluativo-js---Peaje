@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Peaje</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+  <div class="container py-4">
+    <img src="./imagenes/peaje.jpg" alt="imagen peaje" class="hero mb-4">
+    <div class="row g-4 text-center mb-4">
+      <div class="col-12">
+        <h2 class="h5 text-muted mb-0">Selecciona el vehículo para registrar su paso</h2>
+      </div>
+
+      <div class="col-12 col-sm-4">
+        <div id="cardAuto" class="vehiculo-card">
+          <img id="imgAuto" src="./imagenes/automovil.png" alt="Automóvil" class="img-fluid vehiculo-click">
+          <div class="mt-1">Automóvil <span class="price">$5.000</span></div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-4">
+        <div id="cardBus" class="vehiculo-card">
+          <img id="imgBus" src="./imagenes/bus.png" alt="Bus" class="img-fluid vehiculo-click">
+          <div class="mt-1">Bus <span class="price">$10.000</span></div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-4">
+        <div id="cardCamion" class="vehiculo-card">
+          <img id="imgCamion" src="./imagenes/camion.png" alt="Camión" class="img-fluid vehiculo-click">
+          <div class="mt-1">Camión <span class="price">$15.000</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel card shadow-sm rounded-4 overflow-hidden">
+      <div class="card-header text-center py-3">Peaje Popayán - El Tambo</div>
+      <div class="card-body p-4">
+
+        <div class="row g-3 align-items-center mb-1">
+          <div class="col-6 col-md-4 text-md-end text-muted"># Automóviles:</div>
+          <div class="col-6 col-md-4">
+            <input id="inpAutos" class="form-control" value="0" readonly>
+          </div>
+        </div>
+
+        <div class="row g-3 align-items-center mb-1">
+          <div class="col-6 col-md-4 text-md-end text-muted"># Buses:</div>
+          <div class="col-6 col-md-4">
+            <input id="inpBuses" class="form-control" value="0" readonly>
+          </div>
+        </div>
+
+        <div class="row g-3 align-items-center mb-1">
+          <div class="col-6 col-md-4 text-md-end text-muted"># Camiones:</div>
+          <div class="col-6 col-md-4">
+            <input id="inpCamiones" class="form-control" value="0" readonly>
+          </div>
+        </div>
+
+        <hr class="my-3">
+
+        <div class="row g-3 align-items-center">
+          <div class="col-6 col-md-4 text-md-end fw-semibold"># Total Recaudado:</div>
+          <div class="col-6 col-md-4">
+            <div class="input-group">
+              <span class="input-group-text fw-bold">$</span>
+              <input id="inpTotal" class="form-control fw-bold" value="0" readonly>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-4">
+          <button id="btnAbrir" class="btn btn-success btn-pill me-2">Abrir Peaje</button>
+          <button id="btnCerrar" class="btn btn-danger btn-pill" disabled>Cerrar Peaje</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+</body>
+</html>

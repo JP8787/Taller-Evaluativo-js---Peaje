@@ -1,0 +1,67 @@
+
+body { background: #f8fafb; }
+
+
+.hero{
+  width: 50%;
+  height: 300px;           
+  object-fit: cover;      
+  object-position: center; 
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0,0,0,.08);
+  margin: 0 auto 16px; 
+}
+
+.vehiculo-card {
+  border:1px solid #e1e8ed; 
+  border-radius:12px; 
+  background:#fff;
+  box-shadow:0 6px 14px rgba(0,0,0,.08); 
+  padding:1rem; 
+  text-align:center;
+  transition: box-shadow .15s ease;
+}
+.vehiculo-card img {
+  transition: transform .15s ease, filter .15s ease, opacity .15s ease;
+  user-select: none; 
+  cursor: pointer;
+}
+.vehiculo-card:hover img {
+  transform: translateY(-3px); 
+}
+
+
+.vehiculo-card.disabled img { 
+    pointer-events: none; 
+}
+
+
+.price {
+  display:inline-block; 
+  margin-top:.25rem; 
+  padding:.2rem .5rem; 
+  font-weight:600;
+  border-radius: 999px; 
+  background:#5e75c8a4; 
+  border:1px solid #d6e6ff;
+}
+
+
+.panel .card-header {
+  background: #4f6fc1; 
+  color: #fff; 
+  font-weight: 700; 
+  letter-spacing:.3px;
+  text-transform: uppercase;
+}
+.panel .form-control[readonly] { 
+    background:#f4f7f8; 
+}
+
+
+.btn-pill { 
+    border-radius: 999px; 
+    padding:.6rem 1.2rem; 
+}
+
